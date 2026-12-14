@@ -65,6 +65,20 @@ Abra **Revisão** para conferir os arquivos modificados. No **Terminal**, execut
 
 O Hotel é a área do NZ Code para coordenar uma equipe de agentes. Já vem instalado e usa os provedores conectados à IDE. Abra **Agents Hotel** na barra lateral ou pressione **Ctrl + Shift + G**.
 
+### Gestão de equipes · Hotel 1.5.0
+
+Abra **Cidade** para alternar entre projetos em execução. O mapa mostra as filas e as decisões pendentes. Ao trocar de projeto, confira a pasta e escolha novamente o modo de edição.
+
+Abra **Diretor** para favoritar hotéis, conferir entregas, pausar uma fila, ordenar pedidos e definir dependências. A aba **Consumo** reúne chamadas e tokens informados. Os limites diários regulam novos pedidos e podem ser ultrapassados por rodadas já em andamento. A aba **Memória** guarda preferências do projeto.
+
+Em **Entregas → Arquivos**, compare versões e restaure textos elegíveis do hotel atual. Confira a prévia antes de confirmar. Cópias locais podem conter informações privadas. A captura parcial não substitui backups. [Veja os limites e a galeria do Hotel](https://github.com/nuno1227/agents-hotel#modo-diretor--150).
+
+![Painel Diretor com projetos de demonstração no Agents Hotel 1.5.0](https://raw.githubusercontent.com/nuno1227/agents-hotel/v1.5.0/docs/hotel-150-diretor.png)
+
+*Diretor com dados de demonstração da edição independente. No NZ Code, os modelos vêm da própria IDE.*
+
+### Acompanhe a equipe no prédio
+
 [![Agents Hotel com a saída da execução abaixo do prédio e o elevador à direita](https://desgramapelada.cv/nz-hotel-log.png)](https://desgramapelada.cv/nz-hotel-log.png)
 
 *Tarefa de demonstração no NZ Code. [Veja o prédio com o log fechado](https://desgramapelada.cv/nz-hotel-predio.png).*
