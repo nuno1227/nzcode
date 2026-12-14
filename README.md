@@ -2,33 +2,123 @@
 
 # NZ Code
 
-**Editor para Windows com o Agents Hotel integrado.**
+**Uma IDE para Windows que reúne código, terminal e agentes de IA no mesmo projeto.**
 
-[Baixar instalador · Windows x64](https://github.com/nuno1227/nzcode/releases/latest/download/NZ-Code-Setup-x64.exe) · [Versões e verificação](https://github.com/nuno1227/nzcode/releases) · [Código do Agents Hotel](https://github.com/nuno1227/agents-hotel)
+[![Baixar NZ Code para Windows x64](https://img.shields.io/badge/Baixar_NZ_Code-Windows_x64-2563EB?style=for-the-badge)](https://github.com/nuno1227/nzcode/releases/latest/download/NZ-Code-Setup-x64.exe)
+
+[Primeiro projeto](#primeiro-projeto) · [Recursos](#recursos) · [Agents Hotel](#agents-hotel) · [Instalação](#instalação-e-atualizações) · [Versões](https://github.com/nuno1227/nzcode/releases)
 
 </div>
 
-## Primeiros passos
+O NZ Code é um ambiente de desenvolvimento baseado no [OpenCode](https://github.com/anomalyco/opencode). Abra uma pasta, escolha um modelo de IA e trabalhe com os arquivos do projeto. Você pode investigar um erro em uma conversa, testar uma correção no terminal e conferir cada linha alterada no painel de revisão.
 
-1. Feche instalações anteriores do NZ Code e execute **NZ-Code-Setup-x64.exe**. A instalação é feita no perfil do usuário.
-2. Abra **NZ Code Desktop** pelo menu Iniciar e configure seu provedor e modelo.
-3. Abra uma pasta de projeto e selecione **Agents Hotel** na barra lateral. A integração já vem instalada.
-4. Para conhecer o projeto sem solicitar edições, escolha **Só analisar** antes de enviar o pedido. Em **Editar original**, os agentes podem alterar arquivos e executar comandos.
+Para uma tarefa pontual, comece em **Nova sessão**. Para dividir o trabalho entre análise, desenvolvimento e revisão, abra o **Agents Hotel**.
 
-## O que está incluído
+## Primeiro projeto
 
-No Hotel, você pode delegar um pedido, acompanhar as etapas no elevador e consultar as respostas em **Tarefas**. Os andares têm personagens e salas com layouts editáveis. A paleta acompanha as preferências do NZ Code.
+1. [Instale o NZ Code](#instalação-e-atualizações) e abra **NZ Code Desktop** pelo menu Iniciar.
+2. Em **Configurações → Provedores**, conecte o serviço de IA que pretende usar. Em **Modelos**, confira as opções disponíveis para a sua conta.
+3. Use **Abrir projeto** para escolher a pasta do código. Abra uma **Nova sessão** e selecione o modelo.
+4. Comece com um pedido que tenha um resultado fácil de conferir.
 
-O conteúdo necessário para a tarefa pode ser enviado ao provedor selecionado. Confira as alterações antes de aplicá-las e mantenha uma cópia do projeto.
+> Leia o README e os arquivos de configuração. Explique como iniciar o projeto, qual arquivo abre a primeira tela e qual comando roda os testes. Por enquanto, não altere nada.
 
-## Distribuição
+Com esse contexto, você pode selecionar um trecho de código, adicioná-lo à conversa e pedir uma mudança específica.
 
-Este repositório distribui o instalador do NZ Code. A versão atual é para Windows x64 e não tem assinatura de editor verificada. Compare o SHA-256 do arquivo com o publicado na página da versão.
+> Ao enviar o formulário vazio, nada acontece. Mostre uma mensagem abaixo do campo obrigatório, mantenha os dados já digitados e teste o envio com e sem esse campo.
 
-```powershell
-Get-FileHash .\NZ-Code-Setup-x64.exe -Algorithm SHA256
-```
+Abra **Revisão** para conferir os arquivos modificados. No **Terminal**, execute o comando de teste que corresponde ao projeto. Se houver uma falha, selecione a saída relevante e continue na mesma sessão.
 
-Para atualizar, baixe a versão mais recente desta página. Para remover, abra **Configurações → Aplicativos → Aplicativos instalados → NZ Code Desktop**.
+## Recursos
 
-O [Agents Hotel](https://github.com/nuno1227/agents-hotel) também é um projeto open source independente. O repositório dele oferece extensão para VS Code e Antigravity IDE e um lançador para outros terminais Windows. Não é necessário instalar o NZ Code para usá-lo.
+| Área | O que dá para fazer |
+| --- | --- |
+| **Projetos e arquivos** | Alternar entre pastas, abrir arquivos e enviar linhas selecionadas como contexto de um pedido. |
+| **Sessões** | Buscar conversas anteriores, retomar uma investigação ou bifurcar uma conversa a partir de uma mensagem para testar outra solução. |
+| **Modelos e agentes** | Escolher o provedor, trocar de modelo e ajustar o nível de raciocínio quando o modelo oferecer essa opção. |
+| **Terminal integrado** | Rodar o projeto, instalar dependências e executar testes na pasta em que você está trabalhando. |
+| **Revisão de alterações** | Comparar o conteúdo anterior e o novo, identificar quais arquivos mudaram e decidir o que manter antes do commit. |
+| **Espaços de trabalho** | Usar uma árvore de trabalho do Git (*worktree*) para experimentar outra solução em uma pasta separada. |
+| **Contexto** | Acompanhar o limite do modelo e compactar uma conversa longa em um resumo para continuar o trabalho. |
+| **Ambientes** | Trabalhar no Windows ou usar as integrações com WSL e SSH quando esses ambientes estiverem configurados. |
+| **Personalização** | Ajustar atalhos e notificações. Em **Aparência**, escolher temas claros ou escuros, animações e efeitos do cursor. |
+
+### Quando abrir outra sessão?
+
+- **Continue na mesma** se estiver corrigindo um teste que falhou durante a tarefa atual.
+- **Bifurque a conversa** para comparar duas abordagens a partir do mesmo ponto. As conversas ficam separadas, mas ainda podem editar os mesmos arquivos.
+- **Use uma worktree** quando duas tarefas precisarem alterar o mesmo código em paralelo. Assim, cada uma trabalha em sua própria pasta.
+
+## Agents Hotel
+
+O Hotel é a área do NZ Code para coordenar uma equipe de agentes. Já vem instalado e usa os provedores conectados à IDE. Abra **Agents Hotel** na barra lateral ou pressione **Ctrl + Shift + G**.
+
+![Demonstração do Agents Hotel com o prédio em pixel art e o painel de entregas](https://raw.githubusercontent.com/nuno1227/agents-hotel/v0.8.0/docs/hotel.png)
+
+*Imagem de demonstração do projeto Agents Hotel. Na integração nativa, as cores acompanham o tema do NZ Code.*
+
+| Aba | Para que serve |
+| --- | --- |
+| **Prédio** | Envie pedidos, visite os andares, personalize as salas e acompanhe o repasse de trabalho pelo elevador. |
+| **Equipes** | Escolha os especialistas e defina quais etapas dependem das anteriores. |
+| **Tarefas** | Leia o resultado de cada etapa e veja onde a equipe encontrou um problema. |
+| **Atividade** | Consulte os acontecimentos da execução em ordem. |
+
+Em **Hotel e IA**, você pode escolher modelos por dificuldade ou definir um modelo para um especialista. Confira o modo de execução antes de enviar o pedido.
+
+- **Só analisar** é indicado para diagnóstico e planejamento.
+- **Propor em uma cópia** permite revisar a proposta separadamente antes de aplicá-la.
+- **Editar original** permite alterações diretas na pasta selecionada.
+
+Quer usar o Hotel em outro editor? O [projeto open source](https://github.com/nuno1227/agents-hotel) oferece uma extensão para VS Code e Antigravity IDE e um lançador para terminais Windows. A versão independente usa sua própria configuração do OpenCode.
+
+## Instalação e atualizações
+
+**Windows x64** · [Baixar instalador](https://github.com/nuno1227/nzcode/releases/latest/download/NZ-Code-Setup-x64.exe) · [Ver todas as versões](https://github.com/nuno1227/nzcode/releases)
+
+O instalador inclui o aplicativo e o serviço local. Você não precisa instalar o OpenCode separadamente. Para usar worktrees, tenha o Git disponível e abra um repositório Git.
+
+1. Baixe **NZ-Code-Setup-x64.exe**. Os arquivos automáticos *Source code* do GitHub contêm apenas a documentação deste repositório.
+2. O instalador atual não tem assinatura digital de editor. Para conferir se o arquivo corresponde à versão publicada, abra o PowerShell na pasta do download e compare o resultado com o SHA-256 da [mesma versão](https://github.com/nuno1227/nzcode/releases/latest).
+
+   ```powershell
+   Get-FileHash .\NZ-Code-Setup-x64.exe -Algorithm SHA256
+   ```
+
+3. Feche o NZ Code, execute o instalador e abra **NZ Code Desktop**. A instalação é feita no perfil do usuário.
+
+Para atualizar, feche o aplicativo e instale a versão mais recente deste repositório. Para remover, abra **Configurações do Windows → Aplicativos → Aplicativos instalados → NZ Code Desktop**.
+
+## Dúvidas frequentes
+
+<details>
+<summary><strong>Preciso pagar para usar os modelos?</strong></summary>
+
+Cada provedor define preços, cotas e disponibilidade. Confira as condições da sua conta antes de iniciar uma execução com vários agentes. Uma única tarefa pode gerar várias chamadas de IA.
+
+</details>
+
+<details>
+<summary><strong>Meus arquivos ficam no computador?</strong></summary>
+
+Em projetos locais, o NZ Code trabalha na pasta que você abriu. Quando você usa um modelo remoto, o provedor pode receber seu pedido, trechos de arquivos e saídas de ferramentas. Evite incluir senhas, chaves e dados privados. Revise os pedidos de permissão antes de liberar comandos e alterações.
+
+</details>
+
+<details>
+<summary><strong>Conectei uma conta, mas o modelo não aparece. O que conferir?</strong></summary>
+
+Confira se a conta está conectada em **Provedores**, se ela tem acesso ao modelo e se o modelo está habilitado em **Modelos**. No Hotel, confira também o filtro de provedor em **Hotel e IA**.
+
+</details>
+
+<details>
+<summary><strong>Onde relato um problema?</strong></summary>
+
+[Abra uma issue](https://github.com/nuno1227/nzcode/issues/new) com a versão do NZ Code, a versão do Windows, os passos para reproduzir o problema e o que você esperava ver. Remova informações privadas das capturas e dos logs antes de enviar.
+
+</details>
+
+---
+
+Este repositório distribui o **NZ Code** para Windows e sua documentação. O código do **Agents Hotel** está disponível [em repositório próprio, sob a licença MIT](https://github.com/nuno1227/agents-hotel).
