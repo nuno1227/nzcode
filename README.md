@@ -4,7 +4,7 @@
 
 **Uma IDE para Windows que reúne código, terminal e agentes de IA no mesmo projeto.**
 
-[![Baixar NZ Code para Windows x64](https://img.shields.io/badge/Baixar_NZ_Code-Windows_x64-14735E?style=for-the-badge)](https://github.com/nuno1227/nzcode/releases/latest/download/NZ-Code-Setup-x64.exe)
+[![Baixar NZ Code para Windows x64](https://img.shields.io/badge/Baixar_NZ_Code-Windows_x64-9A5324?style=for-the-badge)](https://github.com/nuno1227/nzcode/releases/latest/download/NZ-Code-Setup-x64.exe)
 
 [Primeiro projeto](#primeiro-projeto) · [Recursos](#recursos) · [Agents Hotel](#agents-hotel) · [Instalação](#instalação-e-atualizações) · [Versões](https://github.com/nuno1227/nzcode/releases)
 
@@ -14,13 +14,17 @@ O NZ Code é um ambiente de desenvolvimento baseado no [OpenCode](https://github
 
 Para uma tarefa pontual, comece em **Nova sessão**. Para dividir o trabalho entre análise, desenvolvimento e revisão, abra o **Agents Hotel**.
 
-![Nova sessão no NZ Code com uma pasta de demonstração e o tema Ink](https://desgramapelada.cv/nz-code-ambar.png)
+[![Nova sessão no NZ Code com atalhos para analisar, revisar e planejar](https://desgramapelada.cv/nz-sessao.png)](https://desgramapelada.cv/nz-sessao.png)
 
 ## Aparência e navegação
 
-Na tela inicial, escolha **Nova sessão** para trabalhar com um assistente ou **Agents Hotel** para acompanhar uma equipe. No tema **Ink**, os botões e os atalhos usam o mesmo tom de âmbar que ilumina o letreiro do Hotel.
+Na abertura, o monograma NZ e as curvas acompanham a paleta da IDE. Você pode desativar as animações em **Aparência** ou usar a preferência de movimento reduzido do sistema.
 
-Em [**Aparência**](https://raw.githubusercontent.com/nuno1227/agents-hotel/main/docs/temas-nz.png), experimente **Cloud** para trabalhar com mais luz. A troca também muda o cenário do Hotel. Desmarque **Animações** se preferir transições imediatas.
+[![Abertura do NZ Code no tema Ink](https://desgramapelada.cv/nz-abertura.png)](https://desgramapelada.cv/nz-abertura.png)
+
+Na [tela inicial](https://desgramapelada.cv/nz-inicio.png), escolha **Nova sessão** para trabalhar com um assistente ou **Agents Hotel** para acompanhar uma equipe. No tema **Ink**, os botões e os atalhos usam o mesmo tom de âmbar que ilumina o letreiro do Hotel.
+
+Em [**Aparência**](https://raw.githubusercontent.com/nuno1227/agents-hotel/main/docs/temas-nz.png), experimente **Cloud** para trabalhar com mais luz. A troca também muda o cenário do Hotel.
 
 ## Primeiro projeto
 
@@ -61,9 +65,11 @@ Abra **Revisão** para conferir os arquivos modificados. No **Terminal**, execut
 
 O Hotel é a área do NZ Code para coordenar uma equipe de agentes. Já vem instalado e usa os provedores conectados à IDE. Abra **Agents Hotel** na barra lateral ou pressione **Ctrl + Shift + G**.
 
-![Demonstração do Agents Hotel com o prédio em pixel art e o painel de entregas](https://raw.githubusercontent.com/nuno1227/agents-hotel/main/docs/hotel-nz.png)
+[![Agents Hotel com a saída da execução abaixo do prédio e o elevador à direita](https://desgramapelada.cv/nz-hotel-log.png)](https://desgramapelada.cv/nz-hotel-log.png)
 
-*Tarefa simulada no Hotel integrado ao NZ Code. O tema escuro acende as lanternas na entrada da vila.*
+*Tarefa de demonstração no NZ Code. [Veja o prédio com o log fechado](https://desgramapelada.cv/nz-hotel-predio.png).*
+
+Clique em **Log** para ler a saída abaixo do prédio. A saída tem rolagem própria e quebra linhas longas. Pressione **Esc** para fechar o painel sem sair do Hotel. Use a roda do mouse para ampliar o cenário, arraste para ver outros andares ou dê dois cliques para voltar a 100%.
 
 O painel à direita mantém o pedido à vista. O contador avança quando uma etapa é entregue. Clique no nome da etapa para conferir o trabalho ou em **Elevador** para recolher o painel. Em janelas estreitas, ele começa fechado.
 
