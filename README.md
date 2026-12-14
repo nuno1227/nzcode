@@ -70,7 +70,7 @@ Em **Hotel e IA**, você pode escolher modelos por dificuldade ou definir um mod
 - **Propor em uma cópia** permite revisar a proposta separadamente antes de aplicá-la.
 - **Editar original** permite alterações diretas na pasta selecionada.
 
-Quer usar o Hotel em outro editor? O [projeto open source](https://github.com/nuno1227/agents-hotel) oferece uma extensão para VS Code e Antigravity IDE e um lançador para terminais Windows. A versão independente usa sua própria configuração do OpenCode.
+Quer usar o Hotel em outro editor? O [projeto open source](https://github.com/nuno1227/agents-hotel) oferece uma extensão para VS Code e Antigravity IDE e um lançador para terminais Windows. No Antigravity IDE, o Hotel usa os modelos da conta do Antigravity CLI. No VS Code e no terminal comum, usa o OpenCode local.
 
 ## Instalação e atualizações
 
