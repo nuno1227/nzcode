@@ -4,7 +4,7 @@
 
 **Uma IDE para Windows que reúne código, terminal e agentes de IA no mesmo projeto.**
 
-[![Baixar NZ Code para Windows x64](https://img.shields.io/badge/Baixar_NZ_Code-Windows_x64-2563EB?style=for-the-badge)](https://github.com/nuno1227/nzcode/releases/latest/download/NZ-Code-Setup-x64.exe)
+[![Baixar NZ Code para Windows x64](https://img.shields.io/badge/Baixar_NZ_Code-Windows_x64-14735E?style=for-the-badge)](https://github.com/nuno1227/nzcode/releases/latest/download/NZ-Code-Setup-x64.exe)
 
 [Primeiro projeto](#primeiro-projeto) · [Recursos](#recursos) · [Agents Hotel](#agents-hotel) · [Instalação](#instalação-e-atualizações) · [Versões](https://github.com/nuno1227/nzcode/releases)
 
@@ -13,6 +13,14 @@
 O NZ Code é um ambiente de desenvolvimento baseado no [OpenCode](https://github.com/anomalyco/opencode). Abra uma pasta, escolha um modelo de IA e trabalhe com os arquivos do projeto. Você pode investigar um erro em uma conversa, testar uma correção no terminal e conferir cada linha alterada no painel de revisão.
 
 Para uma tarefa pontual, comece em **Nova sessão**. Para dividir o trabalho entre análise, desenvolvimento e revisão, abra o **Agents Hotel**.
+
+![Nova sessão no NZ Code com uma pasta de demonstração e o tema Ink](https://desgramapelada.cv/nz-code-mare.png)
+
+## Interface Maré
+
+Na tela inicial, escolha **Nova sessão** para trabalhar com um assistente ou **Agents Hotel** para acompanhar uma equipe. A curva que abre a conversa também aparece no céu do Hotel.
+
+Em [**Aparência**](https://raw.githubusercontent.com/nuno1227/agents-hotel/main/docs/temas-nz.png), experimente **Ink** para usar o fundo escuro com detalhes em verde ou **Cloud** para trabalhar com mais luz. A troca também muda o cenário do Hotel. Desmarque **Animações** se preferir transições imediatas.
 
 ## Primeiro projeto
 
@@ -53,9 +61,11 @@ Abra **Revisão** para conferir os arquivos modificados. No **Terminal**, execut
 
 O Hotel é a área do NZ Code para coordenar uma equipe de agentes. Já vem instalado e usa os provedores conectados à IDE. Abra **Agents Hotel** na barra lateral ou pressione **Ctrl + Shift + G**.
 
-![Demonstração do Agents Hotel com o prédio em pixel art e o painel de entregas](https://raw.githubusercontent.com/nuno1227/agents-hotel/v0.8.0/docs/hotel.png)
+![Demonstração do Agents Hotel com o prédio em pixel art e o painel de entregas](https://raw.githubusercontent.com/nuno1227/agents-hotel/main/docs/hotel-nz.png)
 
-*Imagem de demonstração do projeto Agents Hotel. Na integração nativa, as cores acompanham o tema do NZ Code.*
+*Demonstração de uma tarefa simulada no Hotel integrado ao NZ Code.*
+
+O painel à direita mantém o pedido à vista. O contador avança quando uma etapa é entregue. Clique no nome da etapa para conferir o trabalho ou em **Elevador** para recolher o painel. Em janelas estreitas, ele começa fechado.
 
 | Aba | Para que serve |
 | --- | --- |
