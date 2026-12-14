@@ -14,13 +14,13 @@ O NZ Code é um ambiente de desenvolvimento baseado no [OpenCode](https://github
 
 Para uma tarefa pontual, comece em **Nova sessão**. Para dividir o trabalho entre análise, desenvolvimento e revisão, abra o **Agents Hotel**.
 
-![Nova sessão no NZ Code com uma pasta de demonstração e o tema Ink](https://desgramapelada.cv/nz-code-mare.png)
+![Nova sessão no NZ Code com uma pasta de demonstração e o tema Ink](https://desgramapelada.cv/nz-code-ambar.png)
 
-## Interface Maré
+## Aparência e navegação
 
-Na tela inicial, escolha **Nova sessão** para trabalhar com um assistente ou **Agents Hotel** para acompanhar uma equipe. A curva que abre a conversa também aparece no céu do Hotel.
+Na tela inicial, escolha **Nova sessão** para trabalhar com um assistente ou **Agents Hotel** para acompanhar uma equipe. No tema **Ink**, os botões e os atalhos usam o mesmo tom de âmbar que ilumina o letreiro do Hotel.
 
-Em [**Aparência**](https://raw.githubusercontent.com/nuno1227/agents-hotel/main/docs/temas-nz.png), experimente **Ink** para usar o fundo escuro com detalhes em verde ou **Cloud** para trabalhar com mais luz. A troca também muda o cenário do Hotel. Desmarque **Animações** se preferir transições imediatas.
+Em [**Aparência**](https://raw.githubusercontent.com/nuno1227/agents-hotel/main/docs/temas-nz.png), experimente **Cloud** para trabalhar com mais luz. A troca também muda o cenário do Hotel. Desmarque **Animações** se preferir transições imediatas.
 
 ## Primeiro projeto
 
@@ -63,7 +63,7 @@ O Hotel é a área do NZ Code para coordenar uma equipe de agentes. Já vem inst
 
 ![Demonstração do Agents Hotel com o prédio em pixel art e o painel de entregas](https://raw.githubusercontent.com/nuno1227/agents-hotel/main/docs/hotel-nz.png)
 
-*Demonstração de uma tarefa simulada no Hotel integrado ao NZ Code.*
+*Tarefa simulada no Hotel integrado ao NZ Code. O tema escuro acende as lanternas na entrada da vila.*
 
 O painel à direita mantém o pedido à vista. O contador avança quando uma etapa é entregue. Clique no nome da etapa para conferir o trabalho ou em **Elevador** para recolher o painel. Em janelas estreitas, ele começa fechado.
 
