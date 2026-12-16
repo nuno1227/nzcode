@@ -65,7 +65,17 @@ Abra **Revisão** para conferir os arquivos modificados. No **Terminal**, execut
 
 O Hotel é a área do NZ Code para coordenar uma equipe de agentes. Já vem instalado e usa os provedores conectados à IDE. Abra **Agents Hotel** na barra lateral ou pressione **Ctrl + Shift + G**.
 
-### Gestão de equipes · Hotel 1.5.0
+### Agents Hotel 1.7.0
+
+Em **Workspace**, leia a conversa ao lado dos arquivos e compare as capturas de uma edição. O **Estúdio** salva a paleta e as referências no **Cérebro** do projeto.
+
+![Workspace do Agents Hotel com uma entrega de demonstração](https://raw.githubusercontent.com/nuno1227/agents-hotel/v1.7.0/docs/hotel-170-workspace.png)
+
+Use **Maestro** para orientar a próxima etapa ou pausar a equipe. Em **Ajustes**, defina limites para a rodada e ative verificações em navegador para projetos locais de teste. A inspeção requer Python, Playwright, Chrome ou Edge e um modelo com visão. [Veja o passo a passo e os limites dos testes](https://github.com/nuno1227/agents-hotel/tree/v1.7.0#agents-hotel-170).
+
+Para que a revisão consiga confirmar o resultado, guarde os fatos que toda a equipe precisa conferir numa nota de projeto. Por exemplo, registre o nome oficial de uma loja no **Cérebro** e reserve para a habilidade de Desenvolvimento a forma de montar o título da página.
+
+### Gestão de equipes
 
 Abra **Cidade** para alternar entre projetos em execução. O mapa mostra as filas e as decisões pendentes. Ao trocar de projeto, confira a pasta e escolha novamente o modo de edição.
 
