@@ -50,7 +50,7 @@ Em **Configurações → Preferências → Discord**, você pode ocultar o proje
 
 ## Instalação e atualização
 
-Feche o NZ Code ou o Snoopy Code antes de executar [Snoopy-Code-Setup-x64.exe](https://github.com/nuno1227/snoopy-code/releases/latest/download/Snoopy-Code-Setup-x64.exe). A nova marca mantém o perfil da instalação anterior. Abra **Snoopy Code Desktop** pelo menu Iniciar.
+Feche o NZ Code ou o Snoopy Code antes de executar [Snoopy-Code-Setup-x64.exe](https://github.com/nuno1227/snoopy-code/releases/latest/download/Snoopy-Code-Setup-x64.exe). A nova marca mantém o perfil da instalação anterior. Abra **Snoopy Code** pelo menu Iniciar. Se um ícone antigo continuar fixado na barra de tarefas, desafixe-o e fixe a nova entrada do menu Iniciar.
 
 O instalador não tem assinatura digital. Para conferir o download, execute este comando no PowerShell na pasta do arquivo e compare o resultado com o SHA-256 da versão publicada.
 
