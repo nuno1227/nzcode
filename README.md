@@ -24,8 +24,13 @@ Personalize o tema, a aparência e a presença no Discord nas configurações. V
 
 ![Hotel integrado no tema claro](images/snoopy-code-claro.png)
 
-## Instalação e atualização
+## Instalação e atualizações
 
-Feche o Snoopy Code ou NZ Code antes de executar o instalador. O perfil da instalação anterior é mantido. Se o ícone antigo continuar fixado, desafixe-o e fixe o Snoopy Code pelo menu Iniciar.
+1. [Baixe o instalador para Windows x64](https://github.com/nuno1227/snoopy-code/releases/latest/download/Snoopy-Code-Setup-x64.exe). Se você usa o NZ Code ou o Snoopy Code 1.0.2, faça esta atualização manualmente. Salve o trabalho, aguarde as tarefas terminarem e feche o editor antes de instalar. O perfil é mantido.
+2. A partir da **1.0.3**, o Snoopy Code consulta o GitHub 30 segundos depois de abrir e a cada 6 horas. Quando há uma versão nova, um aviso aparece no canto da tela.
+3. **Lembrar-me mais tarde** adia o aviso por 24 horas, inclusive se você reabrir o editor. Uma versão mais recente pode aparecer antes.
+4. **Atualizar** baixa o instalador e confere o SHA-256. O aplicativo pede confirmação antes de fechar. Se estiver no meio de uma tarefa, escolha **Continuar trabalhando**.
 
-O instalador não tem assinatura digital. Confira o SHA-256 na página da versão. Este repositório distribui o aplicativo compilado e a documentação. O [Agents Hotel independente](https://github.com/nuno1227/agents-hotel) tem código aberto e também funciona em outras IDEs.
+O instalador não tem assinatura digital. Para downloads manuais, compare o SHA-256 com o da [versão atual](https://github.com/nuno1227/snoopy-code/releases/latest). Se o Windows ainda mostrar o ícone antigo, desafixe o atalho e fixe o Snoopy Code pelo menu Iniciar.
+
+Este repositório distribui o aplicativo compilado e a documentação. O [Agents Hotel independente](https://github.com/nuno1227/agents-hotel) tem código aberto e também funciona em outras IDEs.
