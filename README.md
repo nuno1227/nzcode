@@ -12,6 +12,12 @@ Editor, terminal e assistente de IA para Windows x64.
 
 ![Área de trabalho com busca e retomada de sessão](images/snoopy-code-inicio.png)
 
+## Novidades da 1.0.4
+
+- **Retomada de tarefas.** Ao reabrir um projeto, o Agents Hotel verifica quais agentes continuam trabalhando e reaproveita entregas confirmadas para evitar repetir etapas.
+- **Menos espera.** O Hotel reutiliza resumos de etapas concluídas. Se faltar uma aprovação ou uma resposta confirmada, ele pede sua intervenção.
+- **Painel compacto.** Veja o agente, a atividade e o tempo total em uma linha. Clique para comparar o tempo de cada fase. O menu de três pontos também se ajusta ao espaço disponível.
+
 ## Do pedido à revisão
 
 1. Abra uma pasta e conecte seu provedor de IA. A tela inicial permite retomar uma conversa ou começar outra.
