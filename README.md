@@ -12,11 +12,11 @@ Editor, terminal e assistente de IA para Windows x64.
 
 ![Área de trabalho com busca e retomada de sessão](images/snoopy-code-inicio.png)
 
-## Novidades da 1.0.6
+## Novidades da 1.0.7
 
-- **Skills no prompt.** Digite `/` no Agents Hotel e filtre por nome ou descrição. Selecione com as setas e Enter, Tab ou clique. Você pode combinar várias skills disponíveis no projeto.
-- **Permissões no terminal.** O engenheiro agora encaminha pedidos de autorização ao painel do Hotel mesmo em projetos sem `opencode.json`. A decisão vale uma vez para o comando exibido.
-- **Confirmação mais clara.** Ações estruturadas mostram o alvo e o risco. Abra **Ver detalhes** para consultar a solicitação completa ou **Adicionar nota** para orientar o agente.
+- **Agents Hotel volta a abrir.** O catálogo de skills é consultado sob demanda. Digite `/` no prompt para pesquisar as skills do projeto.
+- **Atualização direta.** Ao clicar em **Atualizar**, o editor consulta a versão mais recente no GitHub, mesmo que o aviso esteja aberto há horas. Não é preciso instalar as versões intermediárias.
+- **Atalhos e suporte.** O instalador corrige o atalho antigo do Snoopy Code na barra de tarefas. A tela de erro agora aponta para o [GitHub Issues](https://github.com/nuno1227/snoopy-code/issues).
 
 ## Autonomia e memória
 
@@ -42,8 +42,10 @@ Personalize o tema, a aparência e a presença no Discord nas configurações. V
 1. [Baixe o instalador para Windows x64](https://github.com/nuno1227/snoopy-code/releases/latest/download/Snoopy-Code-Setup-x64.exe). Se você usa o NZ Code ou o Snoopy Code 1.0.2, faça esta atualização manualmente. Salve o trabalho, aguarde as tarefas terminarem e feche o editor antes de instalar. O perfil é mantido.
 2. A partir da **1.0.3**, o Snoopy Code consulta o GitHub 30 segundos depois de abrir e a cada 6 horas. Quando há uma versão nova, um aviso aparece no canto da tela.
 3. **Lembrar-me mais tarde** adia o aviso por 24 horas, inclusive se você reabrir o editor. Uma versão mais recente pode aparecer antes.
-4. **Atualizar** baixa o instalador e confere o SHA-256. O aplicativo pede confirmação antes de fechar. Se estiver no meio de uma tarefa, escolha **Continuar trabalhando**.
+4. **Atualizar** baixa o instalador e confere o SHA-256. A partir da 1.0.7, depois da sua confirmação, o editor fecha, instala a atualização em segundo plano e reabre. Versões anteriores ainda podem abrir o instalador. Se estiver no meio de uma tarefa, escolha **Continuar trabalhando**.
 
-O instalador não tem assinatura digital. Para downloads manuais, compare o SHA-256 com o da [versão atual](https://github.com/nuno1227/snoopy-code/releases/latest). Se o Windows ainda mostrar o ícone antigo, desafixe o atalho e fixe o Snoopy Code pelo menu Iniciar.
+**O aviso voltou depois de instalar?** Feche todas as janelas e abra o Snoopy Code pelo menu Iniciar. Confira a versão em **Configurações → Sobre**. Se a barra de tarefas abrir uma cópia antiga, desafixe o ícone e fixe a versão do menu Iniciar.
+
+O instalador não tem assinatura digital. Para downloads manuais, compare o SHA-256 com o da [versão atual](https://github.com/nuno1227/snoopy-code/releases/latest).
 
 Este repositório distribui o aplicativo compilado e a documentação. O [Agents Hotel independente](https://github.com/nuno1227/agents-hotel) tem código aberto e também funciona em outras IDEs.
