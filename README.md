@@ -12,11 +12,12 @@ Editor, terminal e assistente de IA para Windows x64.
 
 ![Área de trabalho com busca e retomada de sessão](images/snoopy-code-inicio.png)
 
-## Novidades da 1.0.4
+## Novidades da 1.0.5
 
-- **Retomada de tarefas.** Ao reabrir um projeto, o Agents Hotel verifica quais agentes continuam trabalhando e reaproveita entregas confirmadas para evitar repetir etapas.
-- **Menos espera.** O Hotel reutiliza resumos de etapas concluídas. Se faltar uma aprovação ou uma resposta confirmada, ele pede sua intervenção.
-- **Painel compacto.** Veja o agente, a atividade e o tempo total em uma linha. Clique para comparar o tempo de cada fase. O menu de três pontos também se ajusta ao espaço disponível.
+- **Terminal no Agents Hotel.** Em **Editar original**, o agente de desenvolvimento pode escolher ferramentas, executar comandos e conferir o resultado. Use esse modo em projetos de confiança. O terminal pode afetar arquivos e serviços fora do projeto.
+- **Decisões durante a tarefa.** O painel da equipe permite autorizar ou recusar ações. O Hotel identifica alguns comandos de maior impacto, mas não detecta todos os efeitos possíveis. Confira o destino antes de aprovar.
+- **Login e publicação.** Quando o agente solicita login assistido na Vercel ou Cloudflare, confirme a conta no navegador. O Hotel retoma a tarefa após o login. O fluxo assistido usa Node.js e npx. Confira o endereço publicado e o conteúdo antes de considerar a entrega concluída.
+- **Vault por projeto.** No Hotel, abra **Ajustes**, informe a pasta do Obsidian, clique em **Salvar caminho** e escolha o nível de acesso. A mudança vale para as próximas rodadas. Trechos das notas consultadas podem ser enviados ao modelo.
 
 ## Do pedido à revisão
 
