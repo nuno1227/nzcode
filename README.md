@@ -12,11 +12,15 @@ Editor, terminal e assistente de IA para Windows x64.
 
 ![Área de trabalho com busca e retomada de sessão](images/snoopy-code-inicio.png)
 
-## Novidades da 1.0.8
+## Novidades da 1.0.9
 
-O **Agents Hotel** agora reconhece os dez papéis internos em projetos novos, mesmo sem `opencode.json`. A correção resolve a falha `Agent not found: "torre-analista"` no início da análise. O Hotel respeita os agentes personalizados e os que você desativou.
+O **Agents Hotel** pode dividir pedidos complexos entre agentes que trabalham ao mesmo tempo. Em **Ajustes da execução → Limite por projeto**, escolha de 1 a 8 agentes. O padrão é 4. Use 1 para trabalhar em sequência.
 
-Se a análise já falhou, atualize o editor, confira a pasta selecionada e refaça a etapa no Hotel. Não é necessário criar arquivos de configuração.
+- **Planejamento.** A equipe automática identifica arquivos e dependências. Se uma tarefa precisa da entrega de outra, ela aguarda.
+- **Desenvolvimento.** Cada agente trabalha em uma cópia temporária, sem terminal nem acesso direto ao Vault. Acompanhe arquivos, recados e pareceres em **Tarefas**.
+- **Revisão.** Cada parte passa por uma revisão local. Alterações fora do escopo ou mudanças concorrentes detectadas bloqueiam a integração. Depois, o Hotel verifica o conjunto e encaminha para a revisão final.
+
+O Hotel mantém um único responsável pela edição quando a divisão é insegura ou quando o pedido envolve, por exemplo, publicação, anexos ou skills. O paralelismo pode aumentar o consumo de tokens. O tempo depende do modelo, das filas do provedor e da tarefa.
 
 ## Autonomia e memória
 
