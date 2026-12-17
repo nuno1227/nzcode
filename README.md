@@ -12,11 +12,11 @@ Editor, terminal e assistente de IA para Windows x64.
 
 ![Área de trabalho com busca e retomada de sessão](images/snoopy-code-inicio.png)
 
-## Novidades da 1.0.7
+## Novidades da 1.0.8
 
-- **Agents Hotel volta a abrir.** O catálogo de skills é consultado sob demanda. Digite `/` no prompt para pesquisar as skills do projeto.
-- **Atualização direta.** Ao clicar em **Atualizar**, o editor consulta a versão mais recente no GitHub, mesmo que o aviso esteja aberto há horas. Não é preciso instalar as versões intermediárias.
-- **Atalhos e suporte.** O instalador corrige o atalho antigo do Snoopy Code na barra de tarefas. A tela de erro agora aponta para o [GitHub Issues](https://github.com/nuno1227/snoopy-code/issues).
+O **Agents Hotel** agora reconhece os dez papéis internos em projetos novos, mesmo sem `opencode.json`. A correção resolve a falha `Agent not found: "torre-analista"` no início da análise. O Hotel respeita os agentes personalizados e os que você desativou.
+
+Se a análise já falhou, atualize o editor, confira a pasta selecionada e refaça a etapa no Hotel. Não é necessário criar arquivos de configuração.
 
 ## Autonomia e memória
 
