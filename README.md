@@ -4,52 +4,56 @@
 
 # Snoopy Code
 
-Editor, terminal e assistente de IA para Windows x64.
+Editor, terminal e assistentes de IA no mesmo espaço de trabalho para Windows x64.
 
-[**Baixar instalador**](https://github.com/nuno1227/snoopy-code/releases/latest/download/Snoopy-Code-Setup-x64.exe) · [Versões e SHA-256](https://github.com/nuno1227/snoopy-code/releases) · [Agents Hotel](https://github.com/nuno1227/agents-hotel)
+[**Baixar o Snoopy Code**](https://github.com/nuno1227/snoopy-code/releases/latest/download/Snoopy-Code-Setup-x64.exe) · [Versão e SHA-256](https://github.com/nuno1227/snoopy-code/releases/latest) · [Agents Hotel](https://github.com/nuno1227/agents-hotel)
 
 </div>
 
-![Área de trabalho com busca e retomada de sessão](images/snoopy-code-inicio.png)
+![Início do Snoopy Code com busca, projetos e atalho para a conversa mais recente](images/snoopy-code-inicio.png)
 
-## Novidades da 1.0.9
+## Comece por uma tarefa
 
-O **Agents Hotel** pode dividir pedidos complexos entre agentes que trabalham ao mesmo tempo. Em **Ajustes da execução → Limite por projeto**, escolha de 1 a 8 agentes. O padrão é 4. Use 1 para trabalhar em sequência.
+1. Clique em **Abrir projeto** e escolha uma pasta. Em **Configurações → Provedores**, conecte o serviço de IA que você quer usar.
+2. Abra **Nova sessão** para conversar sobre o código. Confira os arquivos no editor e use o terminal para executar o projeto.
+3. Para trabalhar com uma equipe, abra **Agents Hotel**. Confira a pasta, o modelo e o modo de edição antes de enviar o pedido.
+4. Para voltar depois, clique em **Continuar** na tela inicial ou procure a conversa em **Buscar sessões**.
 
-- **Planejamento.** A equipe automática identifica arquivos e dependências. Se uma tarefa precisa da entrega de outra, ela aguarda.
-- **Desenvolvimento.** Cada agente trabalha em uma cópia temporária, sem terminal nem acesso direto ao Vault. Acompanhe arquivos, recados e pareceres em **Tarefas**.
-- **Revisão.** Cada parte passa por uma revisão local. Alterações fora do escopo ou mudanças concorrentes detectadas bloqueiam a integração. Depois, o Hotel verifica o conjunto e encaminha para a revisão final.
+> Experimente pedir “Confira por que o checkout perde o foco quando o CEP é inválido. Corrija o problema, rode os testes e diga o que ainda precisa ser verificado no navegador.”
 
-O Hotel mantém um único responsável pela edição quando a divisão é insegura ou quando o pedido envolve, por exemplo, publicação, anexos ou skills. O paralelismo pode aumentar o consumo de tokens. O tempo depende do modelo, das filas do provedor e da tarefa.
+## Acompanhe a entrega
 
-## Autonomia e memória
+No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido para abrir **Tarefas** e conferir os arquivos alterados, os testes executados e os pontos em aberto. Quando falta alguma verificação, **Preparar continuação** monta um novo pedido para você revisar antes de enviar. Seu rascunho é preservado.
 
-- **Terminal no Agents Hotel.** Em **Editar original**, o agente de desenvolvimento pode escolher ferramentas, executar comandos e conferir o resultado. Use esse modo em projetos de confiança. O terminal pode afetar arquivos e serviços fora do projeto.
-- **Decisões durante a tarefa.** O painel da equipe permite autorizar ou recusar ações. O Hotel identifica alguns comandos de maior impacto, mas não detecta todos os efeitos possíveis. Confira o destino antes de aprovar.
-- **Login e publicação.** Quando o agente solicita login assistido na Vercel ou Cloudflare, confirme a conta no navegador. O Hotel retoma a tarefa após o login. O fluxo assistido usa Node.js e npx. Confira o endereço publicado e o conteúdo antes de considerar a entrega concluída.
-- **Vault por projeto.** No Hotel, abra **Ajustes**, informe a pasta do Obsidian, clique em **Salvar caminho** e escolha o nível de acesso. A mudança vale para as próximas rodadas. Trechos das notas consultadas podem ser enviados ao modelo.
+![Agents Hotel integrado com uma verificação de teclado pendente e o botão Preparar continuação](images/snoopy-code.png)
 
-## Do pedido à revisão
+### O que mudou na 1.1.0
 
-1. Abra uma pasta e conecte seu provedor de IA. A tela inicial permite retomar uma conversa ou começar outra.
-2. Peça uma mudança, acompanhe os comandos no terminal e confira os arquivos alterados no editor.
-3. Para dividir o trabalho entre agentes, abra o **Agents Hotel** integrado. Em **Tarefas**, acompanhe cada etapa e revise a entrega.
+- A tela inicial reúne a última sessão, a busca e os projetos. A navegação do Hotel se adapta à largura disponível e respeita a preferência por menos movimento.
+- O resumo da entrega separa o que foi feito do que ainda precisa ser testado. O Hotel identifica o gerenciador de pacotes e pede confirmação se um script de verificação mudar.
+- A abertura do aplicativo, o preparo do motor e operações pesadas como comparar arquivos e criar cópias para os agentes passaram para Rust. O Snoopy Code mantém a interface em Electron e o motor do OpenCode.
 
-![Nova sessão no tema escuro](images/snoopy-code.png)
+<details>
+<summary><strong>Como configurar a equipe, os acessos e a memória</strong></summary>
 
-Personalize o tema, a aparência e a presença no Discord nas configurações. Você decide se o nome do projeto aparece no seu perfil.
+**Trabalho em paralelo** — Em **Ajustes da execução → Limite por projeto**, escolha de 1 a 8 agentes. O padrão é 4. A equipe automática pode separar tarefas independentes em cópias temporárias e revisar cada parte antes de integrar. Alterações em conflito bloqueiam a integração. O consumo de tokens e o tempo variam conforme o pedido e o provedor.
 
-![Hotel integrado no tema claro](images/snoopy-code-claro.png)
+**Arquivos e terminal** — Use **Só analisar** para conhecer um projeto. Em **Editar original**, agentes podem modificar arquivos e executar comandos. Scripts do projeto também podem afetar arquivos e serviços externos. Revise os acessos e o destino de cada publicação antes de autorizar.
+
+**Memória e atalhos** — Use o **Cérebro** para consultar as notas do projeto. Para usar o Obsidian, escolha a pasta do Vault e o nível de acesso em **Ajustes**. Trechos consultados podem ser enviados ao modelo. Digite `/` na área do pedido para ver as habilidades disponíveis.
+
+![Preferências do editor no tema claro, com as opções de organização das sessões](images/snoopy-code-claro.png)
+
+</details>
 
 ## Instalação e atualizações
 
-1. [Baixe o instalador para Windows x64](https://github.com/nuno1227/snoopy-code/releases/latest/download/Snoopy-Code-Setup-x64.exe). Se você usa o NZ Code ou o Snoopy Code 1.0.2, faça esta atualização manualmente. Salve o trabalho, aguarde as tarefas terminarem e feche o editor antes de instalar. O perfil é mantido.
-2. A partir da **1.0.3**, o Snoopy Code consulta o GitHub 30 segundos depois de abrir e a cada 6 horas. Quando há uma versão nova, um aviso aparece no canto da tela.
-3. **Lembrar-me mais tarde** adia o aviso por 24 horas, inclusive se você reabrir o editor. Uma versão mais recente pode aparecer antes.
-4. **Atualizar** baixa o instalador e confere o SHA-256. A partir da 1.0.7, depois da sua confirmação, o editor fecha, instala a atualização em segundo plano e reabre. Versões anteriores ainda podem abrir o instalador. Se estiver no meio de uma tarefa, escolha **Continuar trabalhando**.
+[Baixe o instalador para Windows x64](https://github.com/nuno1227/snoopy-code/releases/latest/download/Snoopy-Code-Setup-x64.exe). Ele ainda não tem assinatura digital. Confira o SHA-256 na [página da versão](https://github.com/nuno1227/snoopy-code/releases/latest). Salve o trabalho e aguarde as tarefas terminarem antes de instalar.
 
-**O aviso voltou depois de instalar?** Feche todas as janelas e abra o Snoopy Code pelo menu Iniciar. Confira a versão em **Configurações → Sobre**. Se a barra de tarefas abrir uma cópia antiga, desafixe o ícone e fixe a versão do menu Iniciar.
+A partir da 1.0.3, o editor procura atualizações no GitHub. **Lembrar-me mais tarde** adia o aviso daquela versão por 24 horas. Na 1.1.0, **Atualizar** baixa e verifica o instalador antes de pedir confirmação para fechar e reiniciar. Você pode escolher **Continuar trabalhando**. Para sair de uma versão antiga, use diretamente o instalador mais recente.
 
-O instalador não tem assinatura digital. Para downloads manuais, compare o SHA-256 com o da [versão atual](https://github.com/nuno1227/snoopy-code/releases/latest).
+Se um atalho continuar abrindo a versão anterior, feche o editor, abra **Snoopy Code** no menu Iniciar e confira **Configurações → Sobre**. Depois, fixe novamente o ícone na barra de tarefas.
 
-Este repositório distribui o aplicativo compilado e a documentação. O [Agents Hotel independente](https://github.com/nuno1227/agents-hotel) tem código aberto e também funciona em outras IDEs.
+---
+
+As imagens usam projetos de demonstração. Este repositório distribui o aplicativo compilado e a documentação. O [Agents Hotel independente](https://github.com/nuno1227/agents-hotel) tem código aberto e também funciona no Antigravity e no VS Code.
