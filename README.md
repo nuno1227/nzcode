@@ -12,7 +12,13 @@ Editor, terminal e assistente de IA para Windows x64.
 
 ![Área de trabalho com busca e retomada de sessão](images/snoopy-code-inicio.png)
 
-## Novidades da 1.0.5
+## Novidades da 1.0.6
+
+- **Skills no prompt.** Digite `/` no Agents Hotel e filtre por nome ou descrição. Selecione com as setas e Enter, Tab ou clique. Você pode combinar várias skills disponíveis no projeto.
+- **Permissões no terminal.** O engenheiro agora encaminha pedidos de autorização ao painel do Hotel mesmo em projetos sem `opencode.json`. A decisão vale uma vez para o comando exibido.
+- **Confirmação mais clara.** Ações estruturadas mostram o alvo e o risco. Abra **Ver detalhes** para consultar a solicitação completa ou **Adicionar nota** para orientar o agente.
+
+## Autonomia e memória
 
 - **Terminal no Agents Hotel.** Em **Editar original**, o agente de desenvolvimento pode escolher ferramentas, executar comandos e conferir o resultado. Use esse modo em projetos de confiança. O terminal pode afetar arquivos e serviços fora do projeto.
 - **Decisões durante a tarefa.** O painel da equipe permite autorizar ou recusar ações. O Hotel identifica alguns comandos de maior impacto, mas não detecta todos os efeitos possíveis. Confira o destino antes de aprovar.
