@@ -10,7 +10,7 @@ Editor, terminal e assistentes de IA no mesmo espaço de trabalho para Windows x
 
 </div>
 
-![Início do Snoopy Code com busca, projetos e atalho para a conversa mais recente](images/snoopy-code-inicio.png)
+![Início do Snoopy Code no tema Nanquim: saudação, cartão para continuar a última conversa, busca e projetos](images/snoopy-code-inicio.png)
 
 ## Comece por uma tarefa
 
@@ -19,6 +19,8 @@ Editor, terminal e assistentes de IA no mesmo espaço de trabalho para Windows x
 3. Para trabalhar com uma equipe, abra **Agents Hotel**. Confira a pasta, o modelo e o modo de edição antes de enviar o pedido.
 4. Para voltar depois, clique em **Continuar** na tela inicial ou procure a conversa em **Buscar sessões**.
 
+![Conversa com o pedido em balão, a resposta com título e código e o campo de pedido flutuante](images/snoopy-code-conversa.png)
+
 > Experimente pedir “Confira por que o checkout perde o foco quando o CEP é inválido. Corrija o problema, rode os testes e diga o que ainda precisa ser verificado no navegador.”
 
 ## Acompanhe a entrega
@@ -26,6 +28,12 @@ Editor, terminal e assistentes de IA no mesmo espaço de trabalho para Windows x
 No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido para abrir **Tarefas** e conferir os arquivos alterados, os testes executados e os pontos em aberto. Quando falta alguma verificação, **Preparar continuação** monta um novo pedido para você revisar antes de enviar. Seu rascunho é preservado.
 
 ![Agents Hotel integrado com uma verificação de teclado pendente e o botão Preparar continuação](images/snoopy-code.png)
+
+### O que mudou na 1.2.0
+
+- Visual novo, chamado **Nanquim**: tinta e papel, cantos redondos e títulos em serifa. O vermelho da coleira do Snoopy marca só o que está ativo.
+- A tela inicial cumprimenta pelo horário e traz um cartão para continuar a última conversa. A área de trabalho é uma folha flutuante e o campo de pedido é uma cápsula.
+- O Agents Hotel integrado usa as mesmas cores e fontes, sem dourado. Os temas claro e escuro seguem a mesma lógica.
 
 ### O que mudou na 1.1.0
 
@@ -42,7 +50,7 @@ No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido 
 
 **Memória e atalhos** — Use o **Cérebro** para consultar as notas do projeto. Para usar o Obsidian, escolha a pasta do Vault e o nível de acesso em **Ajustes**. Trechos consultados podem ser enviados ao modelo. Digite `/` na área do pedido para ver as habilidades disponíveis.
 
-![Preferências do editor no tema claro, com as opções de organização das sessões](images/snoopy-code-claro.png)
+![Tela inicial no tema claro, com a mesma estrutura do Nanquim invertida](images/snoopy-code-claro.png)
 
 </details>
 
@@ -50,7 +58,7 @@ No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido 
 
 [Baixe o instalador para Windows x64](https://github.com/nuno1227/snoopy-code/releases/latest/download/Snoopy-Code-Setup-x64.exe). Ele ainda não tem assinatura digital. Confira o SHA-256 na [página da versão](https://github.com/nuno1227/snoopy-code/releases/latest). Salve o trabalho e aguarde as tarefas terminarem antes de instalar.
 
-A partir da 1.0.3, o editor procura atualizações no GitHub. **Lembrar-me mais tarde** adia o aviso daquela versão por 24 horas. Na 1.1.0, **Atualizar** baixa e verifica o instalador antes de pedir confirmação para fechar e reiniciar. Você pode escolher **Continuar trabalhando**. Para sair de uma versão antiga, use diretamente o instalador mais recente.
+A partir da 1.0.3, o editor procura atualizações no GitHub. **Lembrar-me mais tarde** adia o aviso daquela versão por 24 horas. Desde a 1.1.0, **Atualizar** baixa e verifica o instalador antes de pedir confirmação para fechar e reiniciar. Você pode escolher **Continuar trabalhando**. Para sair de uma versão antiga, use diretamente o instalador mais recente.
 
 Se um atalho continuar abrindo a versão anterior, feche o editor, abra **Snoopy Code** no menu Iniciar e confira **Configurações → Sobre**. Depois, fixe novamente o ícone na barra de tarefas.
 
