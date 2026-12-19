@@ -29,6 +29,15 @@ No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido 
 
 ![Agents Hotel integrado com uma verificação de teclado pendente e o botão Preparar continuação](images/snoopy-code.png)
 
+### O que mudou na 1.4.0
+
+- O Agents Hotel ganhou personagens próprios, um para cada função: Maestro de fraque, Dev de moletom com fone, Qualidade de jaleco com lupa, DevOps de colete, Arquiteta com planta azul, Analista com tablet, Planejadora com prancheta e carregador na Recepção.
+- O prédio reage ao trabalho. Quando a entrega termina com todos os testes passando, estouram fogos ao lado do telhado. Teste falhando faz o andar piscar em vermelho, e cada pedido na fila vira um hóspede esperando na porta.
+- A aba **Equipes** saiu. A equipe automática continua escolhendo quem trabalha em cada etapa.
+- Os nomes dos modelos voltaram a aparecer sem o nome do workspace na frente.
+
+![Prédio do Agents Hotel à noite com fogos ao lado do telhado, a Qualidade piscando e hóspedes esperando na porta](images/snoopy-code-hotel-elenco.png)
+
 ### O que mudou na 1.3.0
 
 - O prédio do Agents Hotel mostra o estado: o andar com trabalho acende, o andar que precisa de você ganha um balão vermelho e os andares parados escurecem.
