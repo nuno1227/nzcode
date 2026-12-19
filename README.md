@@ -29,6 +29,14 @@ No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido 
 
 ![Agents Hotel integrado com uma verificação de teclado pendente e o botão Preparar continuação](images/snoopy-code.png)
 
+### O que mudou na 1.3.0
+
+- O prédio do Agents Hotel mostra o estado: o andar com trabalho acende, o andar que precisa de você ganha um balão vermelho e os andares parados escurecem.
+- Cada função tem a sua sala desenhada, e clicar num andar leva a câmera para dentro dela. Em dezembro, a decoração de Natal fica colorida e cai uma neve fina.
+- A aba **Equipes** do Hotel está oculta. A equipe automática continua escolhendo quem trabalha em cada etapa.
+
+![Prédio do Agents Hotel à noite, com o Desenvolvimento aceso e um alerta vermelho na Qualidade](images/snoopy-code-hotel-predio.png)
+
 ### O que mudou na 1.2.0
 
 - Visual novo, chamado **Nanquim**: tinta e papel, cantos redondos e títulos em serifa. O vermelho da coleira do Snoopy marca só o que está ativo.
