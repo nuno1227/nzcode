@@ -29,6 +29,13 @@ No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido 
 
 ![Agents Hotel integrado com uma verificação de teclado pendente e o botão Preparar continuação](images/snoopy-code.png)
 
+### O que mudou na 1.7.0
+
+- Os controles da sala interativa (Editar sala, Ajustes, zoom e rádio) usam as cores do editor e estão em português.
+- As opções que não valiam para o Hotel saíram das Ajustes da sala, junto com a etiqueta "v0.7.5".
+
+![Sala interativa com o painel Ajustes em português e no tom do editor](images/snoopy-code-sala-controles.png)
+
 ### O que mudou na 1.6.0
 
 - O Hotel avisa pelo Windows quando uma tarefa termina, falha ou pede sua aprovação, só se você estiver em outra janela. A permissão é pedida no primeiro clique no Hotel.
