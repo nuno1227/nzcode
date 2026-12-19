@@ -29,6 +29,17 @@ No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido 
 
 ![Agents Hotel integrado com uma verificação de teclado pendente e o botão Preparar continuação](images/snoopy-code.png)
 
+### O que mudou na 1.5.0
+
+- Os personagens do Agents Hotel foram repaginados: olhos grandes com brilho, bochechas e contorno suave. São 24 figuras, com homens e mulheres de vários tons de pele, cabelos e roupas.
+- Quando mais de um especialista trabalha no mesmo andar, entram variações da função, como o dev e a dev.
+- Em **Hotel e IA → Andares**, a Aparência mostra o retrato e o nome de cada figura.
+- As salas interativas seguem o tom do prédio.
+
+![Os 24 personagens do Agents Hotel](images/snoopy-code-hotel-elenco-24.png)
+
+![Sala interativa do Desenvolvimento no tom Nanquim, com a dev e o dev trabalhando](images/snoopy-code-sala-nanquim.png)
+
 ### O que mudou na 1.4.0
 
 - O Agents Hotel ganhou personagens próprios, um para cada função: Maestro de fraque, Dev de moletom com fone, Qualidade de jaleco com lupa, DevOps de colete, Arquiteta com planta azul, Analista com tablet, Planejadora com prancheta e carregador na Recepção.
