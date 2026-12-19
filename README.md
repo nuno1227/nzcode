@@ -29,6 +29,13 @@ No Hotel, os andares mostram quem está trabalhando. Clique no estado do pedido 
 
 ![Agents Hotel integrado com uma verificação de teclado pendente e o botão Preparar continuação](images/snoopy-code.png)
 
+### O que mudou na 1.6.0
+
+- O Hotel avisa pelo Windows quando uma tarefa termina, falha ou pede sua aprovação, só se você estiver em outra janela. A permissão é pedida no primeiro clique no Hotel.
+- Personagens de cabelo escuro ganharam contorno suave e não somem mais no fundo escuro.
+
+![Personagens de cabelo escuro antes (em cima) e depois do contorno (embaixo)](images/snoopy-code-hotel-contorno.png)
+
 ### O que mudou na 1.5.0
 
 - Os personagens do Agents Hotel foram repaginados: olhos grandes com brilho, bochechas e contorno suave. São 24 figuras, com homens e mulheres de vários tons de pele, cabelos e roupas.
